@@ -115,18 +115,7 @@ Yaxin Luo<sup>*</sup>, **Jiacheng Cui**<sup>*</sup>, Xiaohan Zhao, Xinyi Shang, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/operation-iclr27.png' alt="OpAI-Bench overview" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Operation-Guided Progressive Human-to-AI Text Transformation Benchmark for Multi-Granularity AI-Text Detection](https://arxiv.org/pdf/2606.06481)
-
-Sondos Mahmoud Bsharat, Jiacheng Liu, Xiaohan Zhao, Tianjun Yao, Xinyi Shang, Yi Tang, **Jiacheng Cui**, Ahmed Elhagry, Salwa K. Al Khatib, Hao Li, Salman Khan, Zhiqiang Shen
-
-[**Project**](https://github.com/VILA-Lab/OpAI-Bench) <strong><span class='show_paper_citations' data=''></span></strong>
-- AI-Text Detection Benchmarking
-- Progressive Human-AI Co-editing
-</div>
-</div>
+- <span class="conf-tag">ICLR 2027</span> [Operation-Guided Progressive Human-to-AI Text Transformation Benchmark for Multi-Granularity AI-Text Detection](https://arxiv.org/pdf/2606.06481), Sondos Mahmoud Bsharat, Jiacheng Liu, Xiaohan Zhao, Tianjun Yao, Xinyi Shang, Yi Tang, **Jiacheng Cui**, Ahmed Elhagry, Salwa K. Al Khatib, Hao Li, Salman Khan, Zhiqiang Shen. [![](https://img.shields.io/github/stars/VILA-Lab/OpAI-Bench?style=social&label=Code+Stars)](https://github.com/VILA-Lab/OpAI-Bench)
 
 - <span class="conf-tag">NeurIPS 2026</span> [DELTA: Robustly Training Label-Conditional Diffusion Models with Weak Annotations](https://jiachengcui.com), Dong-Dong Wu, **Jiacheng Cui**, Wei Wang, Zhiqiang Shen, Masashi Sugiyama.
 
