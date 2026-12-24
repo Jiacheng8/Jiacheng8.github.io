@@ -22,6 +22,7 @@ Hi! My name is Jiacheng Cui (崔家诚). I am currently a PhD student in the Mac
 Before joining MBZUAI, I obtained a B.Sc. (Hons) in AI and Computer Science with First Class Honours from the University of Edinburgh in 2024, where I was supervised by Prof. [Hiroshi Shimodaira](https://scholar.google.com/citations?user=U66P_E8AAAAJ&hl=en). I am always open to academic collaboration and discussions related to my research interests. According to [Google Scholar]({{ site.author.googlescholar }}), my publications have received **163 citations**.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted to **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 *SODA* has been accepted to **NeurIPS 2026**. See you in Sydney!
 - *2026.08*: &nbsp;🎉🎉 *PIXAR* has been accepted to **ECCV 2026**. See you in Malmö!
 - *2026.04*: &nbsp;🎉🎉 *HALD* has been accepted to **ICML 2026**. See you in Seoul!
